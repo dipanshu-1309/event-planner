@@ -1,12 +1,55 @@
-# React + Vite
+# 📅 Smart Daily Planner
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based personal planner that combines a **calendar**, **event manager**, and **real-time weather updates** into one beautifully designed dashboard. Plan your days, manage your events, and stay updated with the weather — all in one place!
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🖼️ Demo
 
-## Expanding the ESLint configuration
+> 📌 https://eventplanner-prashant.netlify.app/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📸 Screenshot
+
+### 🏠 Home Page
+![Full Page](screenshot/full-page.PNG)
+
+
+---
+
+## 🚀 Features
+
+### 🗓️ Calendar
+- Monthly calendar view
+- Highlights current day
+- Click any date to add or view events
+
+### 📌 Event Planner
+- Add, view, and delete events
+- Supports multiple events per day
+- Events saved in localStorage
+
+### 🌤️ Weather Integration
+- Shows current and 4-day forecast
+- Auto location via browser 
+- Data from OpenWeatherMap API
+
+### 🎨 UI & UX
+- Clean responsive layout
+- Compatible for mobile view
+- Built with Tailwind CSS / Bootstrap
+
+---
+
+## 🛠️ Tech Stack
+
+| Feature         | Technology Used               |
+|-----------------|-------------------------------|
+| Framework       | React.js                      |
+| Styling         | Tailwind CSS or Bootstrap     |
+| Calendar        | `react-calendar`              |
+| State Handling  | React Hooks, useContext       |
+| API Integration | OpenWeatherMap API            |
+| Storage         | localStorage (for now)        |
+| Icons           | ReactIcons                    |
