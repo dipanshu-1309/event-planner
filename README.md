@@ -6,15 +6,7 @@ A React-based personal planner that combines a **calendar**, **event manager**, 
 
 ## 🖼️ Demo
 
-> 📌 https://eventplanner-prashant.netlify.app/)
-
----
-
-## 📸 Screenshot
-
-### 🏠 Home Page
-![Full Page](screenshot/full-page.PNG)
-
+> 📌 (https://event-planner-dipanshu.netlify.app/)
 
 ---
 
